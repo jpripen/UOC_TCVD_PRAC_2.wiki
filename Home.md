@@ -17,6 +17,4 @@ Se puede ver el dataset en la siguiente dirección https://www.kaggle.com/uciml/
 
 También puede descargarlo en este mismo repositorio con el nombre de "winequality-red.csv"
 
-## Licencia
-El contenido de este proyecto esta licencia bajo la Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, y el código fuente usadao para mostrar este contenido esta licenciado bajo la MIT license.
 
